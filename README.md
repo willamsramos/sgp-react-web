@@ -447,8 +447,34 @@ implementados em uma etapa futura.
 
 ## 📸 Screenshots
 
-As imagens demonstrativas da aplicação serão adicionadas
-ao diretório docs/screenshots em uma próxima etapa.
+### 🔐 Tela de login
+
+![Tela de login](docs/screenshots/login.webp)
+
+### 📊 Dashboard — Tema claro
+
+![Dashboard claro](docs/screenshots/dashboard-light.webp)
+
+### 🌙 Dashboard — Tema escuro
+
+![Dashboard escuro](docs/screenshots/dashboard-dark.webp)
+
+### 👥 Gerenciamento de usuários
+
+![Usuários](docs/screenshots/usuarios.webp)
+
+### 📁 Gerenciamento de projetos
+
+![Projetos](docs/screenshots/projetos.webp)
+
+### 📋 Gerenciamento de tarefas
+
+![Tarefas](docs/screenshots/tarefas.webp)
+
+### 🗑️ Confirmação de exclusão
+
+![Confirmação de exclusão](docs/screenshots/confirmacao-exclusao.webp)
+
 
 ## 📚 Conceitos aplicados
 
@@ -482,7 +508,7 @@ ao diretório docs/screenshots em uma próxima etapa.
 - [x] Build de produção.
 - [x] Validação funcional manual.
 - [x] Auditoria de dependências npm.
-- [ ] Documentação visual com screenshots.
+- [x] Documentação visual com screenshots.
 - [ ] Testes automatizados com Vitest.
 - [ ] Otimização de imagens.
 - [ ] Lazy Loading e Code Splitting.
