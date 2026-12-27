@@ -1,0 +1,5 @@
+.sgp-footer{margin-top:auto;background:#e9f1f7;border-top:1px solid var(--sgp-border);color:#48667c}
+.sgp-footer-inner{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.15rem 0}
+.sgp-footer img{width:42px;height:auto}
+.sgp-footer .nav-link{color:#48667c;font-weight:600}
+.sgp-footer .nav-link:hover{color:var(--sgp-orange)}

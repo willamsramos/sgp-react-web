@@ -1,0 +1,11 @@
+.sgp-navbar{background:linear-gradient(90deg,#002a44,#003d60 62%,#00507d);box-shadow:0 8px 24px rgba(0,42,68,.18);padding:.65rem 0}
+.sgp-brand{background:#fff;border-radius:.75rem;padding:.35rem .65rem;margin-right:1.25rem}
+.sgp-brand img{display:block;width:168px;max-width:48vw;height:auto}
+.sgp-navbar .nav-link{color:#dbeaf4!important;font-weight:650;border-radius:.6rem;padding:.55rem .8rem!important;margin:.1rem}
+.sgp-navbar .nav-link:hover{color:#fff!important;background:rgba(255,255,255,.12)}
+.sgp-navbar .nav-link.active{color:#fff!important;background:var(--sgp-orange)}
+.sgp-navbar .navbar-toggler{border-color:rgba(255,255,255,.45)}
+.sgp-navbar .navbar-toggler-icon{filter:invert(1)}
+.sgp-navbar .btn-logout{border:1px solid rgba(255,255,255,.65);color:#fff;background:transparent}
+.sgp-navbar .btn-logout:hover{background:#fff;color:var(--sgp-navy)}
+@media(max-width:991.98px){.sgp-navbar .navbar-collapse{padding-top:1rem}.btn-logout{width:100%;margin-top:.65rem}}
