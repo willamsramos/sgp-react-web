@@ -88,7 +88,7 @@ function Projetos() {
                     <tbody>
                       {filtrados.map((projeto) => (
                         <tr key={projeto.id}>
-                          <td style={{minWidth:"220px"}}><span className="cell-main d-block">{projeto.nome}</span><span className="cell-muted">{projeto.descricao || "Sem descrição"}</span></td>
+                          <td style={{ minWidth: "220px" }}><span className="cell-main d-block">{projeto.nome}</span><span className="cell-muted">{projeto.descricao || "Sem descrição"}</span></td>
                           <td className="text-nowrap">{formatarData(projeto.dataInicio)}<span className="cell-muted d-block">até {formatarData(projeto.dataConclusao)}</span></td>
                           <td><BadgeStatus projeto valor={projeto.status} /></td>
                           <td>{projeto.responsavel?.nome || "—"}</td>

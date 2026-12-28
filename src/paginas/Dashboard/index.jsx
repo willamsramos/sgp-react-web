@@ -44,7 +44,7 @@ function Resumo({ tarefas, projetos }) {
       if (dia < limite) prazos.push({ ...t, dia, projeto: projeto.nome });
     }
   }
-  prazos.sort((a,b) => a.dia - b.dia);
+  prazos.sort((a, b) => a.dia - b.dia);
   const atrasadas = prazos.filter(t => t.dia < hoje).length;
   return <>
     <div className="col-lg-6">
@@ -56,7 +56,7 @@ function Resumo({ tarefas, projetos }) {
           {Array.from(porProjeto.values()).map(p => (
             <div key={p.id} className="mb-3">
               <div className="linha"><Link to={"/projetos/" + p.id}>{p.nome}</Link>
-                <span>{p.total ? p.feitas + "/" + p.total + " · " + Math.round(100*p.feitas/p.total) + "%" : "Sem tarefas"}</span>
+                <span>{p.total ? p.feitas + "/" + p.total + " · " + Math.round(100 * p.feitas / p.total) + "%" : "Sem tarefas"}</span>
               </div>
               {!!p.total && <progress aria-label={p.nome} max={p.total} value={p.feitas} />}
             </div>
@@ -201,7 +201,7 @@ function Dashboard() {
                 {cards.map((card, i) => (
                   <div className="col-sm-6 col-xl-3" key={card.rotulo}>
                     <Link className="surface-card stat-card d-block text-decoration-none" to={card.caminho}>
-                      <span className={"indicador badge-" + ["ativo","fazendo","pendente","ativo"][i]}><Icone nome={["Pessoas","Pasta","Tempo","Feito"][i]} tamanho={21} /></span>
+                      <span className={"indicador badge-" + ["ativo", "fazendo", "pendente", "ativo"][i]}><Icone nome={["Pessoas", "Pasta", "Tempo", "Feito"][i]} tamanho={21} /></span>
                       <span className="stat-label">{card.rotulo}</span>
                       <span className="stat-value d-block">{card.valor}</span>
                       <span className="stat-help">{card.ajuda}</span>

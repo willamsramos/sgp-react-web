@@ -39,8 +39,8 @@ function Tarefas() {
     const termo = busca.trim().toLowerCase();
     const itens = tarefas.filter(({ status }) => !filtro || status === filtro || (filtro === "CONCLUIDA" && status === "FINALIZADA"));
     if (!termo) return itens;
-    return itens.filter((t) => [t.titulo, t.descricao, t.status, t.status === "FAZENDO" ? "Em andamento" : "", ["CONCLUIDA","FINALIZADA"].includes(t.status) ? "Concluída" : "", t.prioridade, nomeProjeto(t.projetoId)].join(" ").toLowerCase().includes(termo));
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    return itens.filter((t) => [t.titulo, t.descricao, t.status, t.status === "FAZENDO" ? "Em andamento" : "", ["CONCLUIDA", "FINALIZADA"].includes(t.status) ? "Concluída" : "", t.prioridade, nomeProjeto(t.projetoId)].join(" ").toLowerCase().includes(termo));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tarefas, filtro, busca, projetos]);
 
   const excluir = async () => {
@@ -95,7 +95,7 @@ function Tarefas() {
                     <tbody>
                       {filtradas.map((tarefa) => (
                         <tr key={tarefa.id}>
-                          <td style={{minWidth:"220px"}}><span className="cell-main d-block">{tarefa.titulo}</span><span className="cell-muted">{tarefa.descricao || "Sem descrição"}</span></td>
+                          <td style={{ minWidth: "220px" }}><span className="cell-main d-block">{tarefa.titulo}</span><span className="cell-muted">{tarefa.descricao || "Sem descrição"}</span></td>
                           <td>{nomeProjeto(tarefa.projetoId)}</td>
                           <td className="text-nowrap">{formatarData(tarefa.dataConclusao)}</td>
                           <td><BadgeStatus valor={tarefa.prioridade} /></td>

@@ -88,7 +88,7 @@ function Usuarios() {
                     <tbody>
                       {filtrados.map((usuario) => (
                         <tr key={usuario.id}>
-                          <td><span className="avatar" aria-hidden="true">{usuario.nome?.trim().split(/\s+/).slice(0,2).map(n => n[0]).join("").toUpperCase()}</span><span className="cell-main d-block">{usuario.nome}</span><span className="cell-muted">{usuario.email}</span></td>
+                          <td><span className="avatar" aria-hidden="true">{usuario.nome?.trim().split(/\s+/).slice(0, 2).map(n => n[0]).join("").toUpperCase()}</span><span className="cell-main d-block">{usuario.nome}</span><span className="cell-muted">{usuario.email}</span></td>
                           <td>{usuario.cpf || "—"}</td>
                           <td>{formatarData(usuario.dataNascimento)}</td>
                           <td><BadgeStatus valor={usuario.status} /></td>
